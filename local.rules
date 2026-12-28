@@ -1,0 +1,1 @@
+alert icmp 127.0.0.1 any -> 127.0.0.1 any (msg:"CyberShield LAB ICMP Echo Request"; itype:8; sid:1000001; rev:1; priority:3;)
